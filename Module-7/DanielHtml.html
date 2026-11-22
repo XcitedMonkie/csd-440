@@ -1,0 +1,62 @@
+
+<!--
+    Daniel Fryer
+    11/22/2026
+    Main HTML page
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Registration Form</title>
+    <link rel="stylesheet" href="fryer.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Registration Form</h1>
+        <p>Please complete all fields below.</p>
+
+        <form action="DanielResponse.php" method="POST">
+
+            <label for="firstName">First Name:</label>
+            <input type="text" id="firstName"
+                   name="firstName" required>
+
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName"
+                   name="lastName" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email"
+                   name="email" required>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age"
+                   name="age" min="18" max="100" required>
+
+            <label for="birthDate">Date of Birth:</label>
+            <input type="date" id="birthDate"
+                   name="birthDate" required>
+
+            <label for="favoriteColor">Favorite Color:</label>
+            <input type="color" id="favoriteColor"
+                   name="favoriteColor" value="#663399">
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms"
+                       name="terms" value="yes" required>
+                <label for="terms">
+                    I agree to the terms and conditions.
+                </label>
+            </div>
+
+            <button type="submit">Submit Registration</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
