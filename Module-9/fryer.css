@@ -1,0 +1,229 @@
+
+/*
+    Daniel Fryer
+
+    CSS file for the PHP class
+
+*/
+
+/* Main page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Page heading */
+h1 {
+    text-align: center;
+    color: #333333;
+    margin-bottom: 25px;
+}
+
+/* Page heading small*/
+h6 {
+    text-align: center;
+    color: #333333;
+    margin-bottom: 25px;
+}
+
+/* Table styling */
+table {
+    width: 75%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Table cells */
+td {
+    border: 1px solid #cccccc;
+    padding: 15px;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* Alternating row colors */
+tr:nth-child(even) {
+    background-color: #e6f0ff;
+}
+
+/* Highlight row when hovering */
+tr:hover {
+    background-color: #cce0ff;
+}
+
+.container h2 {
+    text-align: center;
+}
+
+/* Dropdown styling */
+.container select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+    background-color: white;
+    margin-top: 5px;
+}
+
+
+/* ===================================
+   Registration Form Styling
+   =================================== */
+
+/* Form container */
+.container {
+    max-width: 600px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Form description */
+.container p {
+    text-align: center;
+    color: #555555;
+    margin-bottom: 20px;
+}
+
+/* Form labels */
+.container label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333333;
+}
+
+/* Form input fields */
+.container input:not([type="checkbox"]) {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+/* Highlight input when selected */
+.container input:focus {
+    border-color: #6699cc;
+    outline: 2px solid #cce0ff;
+}
+
+/* Favorite color picker */
+.container input[type="color"] {
+    height: 50px;
+    cursor: pointer;
+}
+
+/* Checkbox section */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.checkbox-group label {
+    margin: 0;
+    font-weight: normal;
+}
+
+.checkbox-group input {
+    width: auto;
+    cursor: pointer;
+}
+
+/* Submit button and return button */
+.container button,
+.back-button {
+    display: block;
+    width: 100%;
+    background-color: #336699;
+    color: white;
+    padding: 12px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+/* Button hover effect */
+.container button:hover,
+.back-button:hover {
+    background-color: #264d73;
+}
+
+/* ===================================
+   Registration Results Styling
+   =================================== */
+
+/* Results table */
+.container table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+/* Results table header */
+.container th {
+    background-color: #336699;
+    color: white;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    text-align: left;
+}
+
+/* Results table cells */
+.container td {
+    padding: 12px;
+    text-align: left;
+    font-size: 16px;
+}
+
+/* Favorite color preview */
+.color-preview {
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    border: 1px solid #999999;
+    vertical-align: middle;
+    margin-left: 10px;
+}
+
+/* ===================================
+   Error Message Styling
+   =================================== */
+
+/* Error list */
+.error-list {
+    color: #b00020;
+    background-color: #fff0f0;
+    padding: 20px 20px 20px 40px;
+    border: 1px solid #ffcccc;
+    border-radius: 5px;
+}
+
+/* Individual error messages */
+.error-list li {
+    margin-bottom: 8px;
+}
+
+/* Error message */
+.error {
+    color: #b00020;
+    text-align: center;
+    font-weight: bold;
+}
